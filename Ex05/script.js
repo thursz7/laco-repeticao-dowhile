@@ -11,25 +11,25 @@ do {
         "Escolha uma opção:"
     );
 
-    switch (opcao) {
-        case "1":
-            totalPedido += 5;
-            alert("Café Expresso adicionado!");
-            break;
-        case "2":
-            totalPedido += 7;
-            alert("Cappuccino adicionado!");
-            break;
-        case "3":
-            totalPedido += 4;
-            alert("Pão de Queijo adicionado!");
-            break;
-        case "0":
-            break; // Sai do switch para encerrar o loop
-        default:
-            alert("Opção inválida");
-            break;
+    if (opcao === "1") {
+        totalPedido += 5;
+        alert("Café Expresso adicionado!");
+    } 
+    else if (opcao === "2") {
+        totalPedido += 7;
+        alert("Cappuccino adicionado!");
+    } 
+    else if (opcao === "3") {
+        totalPedido += 4;
+        alert("Pão de Queijo adicionado!");
+    } 
+    else if (opcao === "0") {
+        
+    } 
+    else {
+        alert("Opção inválida");
     }
+
 } while (opcao !== "0");
 
 alert(`Pedido finalizado. O total da sua conta é R$ ${totalPedido.toFixed(2)}`);
